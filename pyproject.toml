@@ -1,14 +1,16 @@
 [build-system]
-requires = ["hatchling"]
+requires = [ "hatchling",]
 build-backend = "hatchling.build"
 
 [project]
 name = "tmux-clever-history"
-version = "0.1.0"
+version = "1.0.0"
 description = "Better tmux history navigation — toggle between N unique entries"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+
+[project.license]
+text = "MIT"
 
 [project.scripts]
 tmux-clever-history = "tmux_clever_history.main:main"
