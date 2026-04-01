@@ -4,7 +4,12 @@ Keep track of tmux window history and provide navigate them.
 Unreviewed AI-generate code. However I use it.
 
 ## Motivations
-Toggle is great. But sometimes you want to toggle between three things.
+Toggle is great. But sometimes you want to toggle between three things. Also...  I might like to do something really clever in the future
+
+## Alternatives and prior work
+tmux has a build in `last-window` function to select the last window. You can implement something similar with tmux itself.
+
+I found a project called tmux-history-stack, but it was written in bash and didn't have commands to go back two tabs.
 
 
 ## Installation
